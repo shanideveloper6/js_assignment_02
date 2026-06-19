@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 02 - Convert temperature</title>
+    <link rel="icon" href="./icon.png">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        h1{
+            background-color: black;
+            color: white;
+            padding: 20px 10px;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+        h2{
+            background-color: whitesmoke;
+            color: rgb(33, 33, 33);
+            padding: 20px 10px;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript</h1>
+    <h2>Assignment 02 - Convert temperature</h2>
+    <script>
+        // Celsius → Fahrenheit
+        let celsius = +prompt("Enter Temperature in Celsius!")
+        let fahrenheit = (celsius*9/5)+32
+        console.log(celsius + "°C = " + fahrenheit.toFixed(2) + " °F" );
+        alert(celsius + "°C = " + fahrenheit.toFixed(2) + " °F" );
+        
+        
+         //  Fahrenheit → Celsius 
+         let fahrenheit2 = +prompt("Enter Temperature in Fahrenheit!")
+         let celsius2 = (fahrenheit2 - 32) * 5/9
+        console.log(fahrenheit2 + "°F = " + celsius2.toFixed(2) + " °C" );
+        alert(fahrenheit2 + "°F = " + celsius2.toFixed(2) + " °C" );
+    </script>
+</body>
+</html>
